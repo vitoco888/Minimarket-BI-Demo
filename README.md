@@ -93,6 +93,41 @@ Podrás revisar:
 - Diferencias de caja
 - Resultado del negocio
 
+---<section style="text-align:center;
+                background:#102D4D;
+                color:white;
+                padding:30px;
+                border-radius:12px;
+                margin:25px 0;">
+
+    <h2>📊 Conoce mi propuesta de servicios</h2>
+
+    <p>
+        Transformo tus datos en información útil
+        para tomar mejores decisiones.
+    </p>
+
+    <p>
+        Excel · Bases de datos · PDF · Documentos
+        · Apps de pago
+    </p>
+
+    <a href="https://docs.google.com/presentation/d/1-FyZXdZu3ZUkYMDkKqfQ2aeDDHhfev8r/preview"
+       target="_blank"
+       rel="noopener noreferrer"
+       style="display:inline-block;
+              background:#FFC107;
+              color:#102D4D;
+              padding:15px 25px;
+              border-radius:8px;
+              font-weight:bold;
+              text-decoration:none;">
+
+        📊 VER PRESENTACIÓN
+
+    </a>
+
+</section>
 ---
 
 # 🎥 Conoce la solución
