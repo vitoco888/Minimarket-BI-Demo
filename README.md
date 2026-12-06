@@ -2,7 +2,7 @@
 
 ## Controla tu negocio desde cualquier lugar
 
-Una solución de **Business Intelligence para minimarkets y pequeños comercios**, diseñada para transformar la información de tu negocio en una herramienta simple de gestión.
+Una solución de **Business Intelligence para PYMEs, minimarkets y pequeños comercios**, diseñada para transformar la información de tu negocio en una herramienta simple de gestión.
 
 Podrás visualizar de forma clara información relacionada con:
 
@@ -14,6 +14,26 @@ Podrás visualizar de forma clara información relacionada con:
 - 📈 Evolución del negocio
 
 La información puede ser consultada desde un computador o dispositivo móvil.
+
+---
+
+# 📊 Conoce mi propuesta de servicios
+
+**Transformo tus datos en información útil para tomar mejores decisiones.**
+
+Integro información proveniente de diferentes fuentes:
+
+- 📗 Planillas Excel
+- 📁 Archivos CSV
+- 🗄️ Bases de datos
+- 📄 Archivos PDF y documentos
+- 💳 Aplicaciones de pago
+- 💻 Sistemas administrativos
+- ☁️ Otras fuentes de información
+
+Conoce cómo podemos transformar tus datos en paneles de gestión personalizados, con gráficos e indicadores que facilitan la toma de decisiones.
+
+👉 **[▶ VER PRESENTACIÓN DE SERVICIOS](https://docs.google.com/presentation/d/1-FyZXdZu3ZUkYMDkKqfQ2aeDDHhfev8r/preview)**
 
 ---
 
@@ -32,12 +52,19 @@ Por eso, antes de implementar la solución, revisamos cómo administras actualme
 
 También analizamos qué herramientas utilizas actualmente, por ejemplo:
 
-- Sistema de ventas o punto de venta
+- Sistemas de ventas o puntos de venta (POS)
+- TUU
+- Getnet
+- SumUp
+- Mercado Pago
+- Bsale
 - Excel
 - Archivos CSV
-- Planillas
+- Bases de datos
 - Sistemas administrativos
 - Otras fuentes de información
+
+La integración dependerá de la información disponible y de las posibilidades de acceso a cada plataforma.
 
 A partir de este análisis diseñamos un **panel personalizado**, adaptado a la realidad y necesidades de tu negocio.
 
@@ -95,19 +122,21 @@ Podrás revisar:
 
 ---
 
-## 📊 Conoce mi propuesta de servicios
+# 🚦 Indicadores de gestión
 
-Transformo tus datos en información útil para tomar mejores decisiones.
+Los paneles pueden incorporar indicadores visuales de acuerdo con las metas definidas para tu negocio.
 
-Excel · Bases de datos · PDF · Documentos · Apps de pago
+- 🟢 **Verde:** indicador dentro de lo esperado.
+- 🟡 **Amarillo:** indicador que requiere atención.
+- 🔴 **Rojo:** indicador que requiere una acción correctiva.
 
-**[▶ Ver presentación de servicios](https://docs.google.com/presentation/d/1-FyZXdZu3ZUkYMDkKqfQ2aeDDHhfev8r/preview)**
+Esto permite identificar rápidamente situaciones que necesitan atención, sin tener que revisar grandes cantidades de información.
 
 ---
 
 # 🎥 Conoce la solución
 
-A continuación puedes ver tres ejemplos de cómo se presenta la información.
+A continuación puedes ver tres ejemplos de cómo se presenta la información mediante paneles de gestión.
 
 ---
 
@@ -153,19 +182,45 @@ Revisamos cómo registras actualmente:
 
 ### 2️⃣ Analizamos la información disponible
 
-Evaluamos qué datos pueden utilizarse y desde qué sistemas o archivos podemos obtenerlos.
+Evaluamos qué datos pueden utilizarse y desde qué sistemas, aplicaciones o archivos podemos obtenerlos.
 
-### 3️⃣ Diseñamos tu solución
+### 3️⃣ Integramos y transformamos los datos
 
-Construimos los indicadores y paneles que sean realmente útiles para tu negocio.
+Mediante procesos ETL:
 
-### 4️⃣ Implementamos la solución
+- Extraemos la información.
+- Limpiamos y validamos los datos.
+- Unificamos las diferentes fuentes.
+- Preparamos la información para su visualización.
 
-Organizamos la información y dejamos disponible una herramienta de consulta simple y visual.
+### 4️⃣ Diseñamos tu solución
 
-### 5️⃣ Seguimiento y mejoras
+Construimos los indicadores, gráficos y paneles que sean realmente útiles para tu negocio.
+
+### 5️⃣ Implementamos la solución
+
+Organizamos la información y dejamos disponible una herramienta de consulta simple y visual, accesible desde un computador o dispositivo móvil.
+
+### 6️⃣ Seguimiento y mejoras
 
 La solución puede continuar evolucionando de acuerdo con nuevas necesidades de tu negocio.
+
+---
+
+# 🔒 Seguridad y confidencialidad
+
+La información de tu negocio debe ser tratada de manera responsable.
+
+Para realizar un diagnóstico inicial podemos trabajar con:
+
+- Archivos Excel o CSV.
+- Datos de ejemplo.
+- Información anonimizada.
+- Exportaciones desde tus sistemas actuales.
+
+**No necesitas entregar contraseñas ni claves de acceso para realizar el diagnóstico inicial.**
+
+Los mecanismos de integración y acceso a la información serán acordados previamente.
 
 ---
 
@@ -187,24 +242,52 @@ El objetivo es ayudarte a responder preguntas como:
 
 > **¿Cómo está funcionando mi negocio?**
 
+Todo esto utilizando la información que tu negocio ya genera.
+
+---
+
+# 🏢 Soluciones para diferentes tipos de empresas
+
+La solución no está limitada exclusivamente a minimarkets.
+
+También puede adaptarse a:
+
+- Pequeñas y medianas empresas.
+- Comercios y tiendas.
+- Distribuidoras.
+- Empresas de servicios.
+- Emprendedores.
+- Áreas administrativas.
+- Organizaciones que necesiten controlar sus indicadores de gestión.
+
+Cada solución se diseña de acuerdo con las necesidades de la organización y la información disponible.
+
 ---
 
 # 📱 ¿Te interesa una solución para tu negocio?
 
-Podemos revisar juntos cómo administras actualmente la información de tu minimarket o comercio y evaluar una solución adaptada a tus necesidades.
+## Agenda un diagnóstico gratuito de 20 minutos
+
+Podemos revisar juntos cómo administras actualmente la información de tu negocio y evaluar una solución adaptada a tus necesidades.
+
+Sin compromiso.
 
 ## 👤 Víctor Miranda
 
 <img src="https://github.com/vitoco888.png" width="180" alt="Víctor Miranda">
 
-**Business Intelligence para PYMEs**
+**Ingeniero de Datos | Business Intelligence para PYMEs**
 
-📱 **WhatsApp:** +56 9 8891 5080
+📱 **WhatsApp:** [+56 9 2230 6637](https://wa.me/56922306637)
 
-📷 **Instagram:** @victormiranda.bi
+📷 **Instagram:** [@victormiranda.bi](https://www.instagram.com/victormiranda.bi/)
+
+💼 **LinkedIn:** [Víctor Miranda](https://www.linkedin.com/in/vitoco/)
+
+📊 **Presentación:** [Conoce mi propuesta de servicios](https://docs.google.com/presentation/d/1-FyZXdZu3ZUkYMDkKqfQ2aeDDHhfev8r/preview)
 
 ---
 
-### 🛒 Minimarket BI
+# 🛒 Minimarket BI
 
-**Transformamos la información de tu negocio en mejores decisiones.**
+**Transformo tus datos en información útil para tomar mejores decisiones.**
