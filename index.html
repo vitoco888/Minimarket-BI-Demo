@@ -1,414 +1,885 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Minimarket | Víctor Miranda</title>
+    <meta charset="UTF-8">
 
-  <style>
-    * {
-      box-sizing: border-box;
-    }
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-    body {
-      margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      background: #f4f7fb;
-      color: #1f2937;
-      line-height: 1.6;
-    }
+    <title>Minimarket BI | Víctor Miranda</title>
 
-    header {
-      background: #0f2747;
-      color: white;
-      text-align: center;
-      padding: 55px 20px;
-    }
+    <style>
 
-    header h1 {
-      margin: 0;
-      font-size: 42px;
-    }
+        * {
+            box-sizing: border-box;
+        }
 
-    header p {
-      font-size: 21px;
-      margin: 10px 0 0;
-    }
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f7fb;
+            color: #1f2937;
+            line-height: 1.6;
+        }
 
-    .subtitulo {
-      margin-top: 15px;
-      font-size: 16px;
-      color: #dbeafe;
-    }
+        header {
+            background: #0f2747;
+            color: white;
+            text-align: center;
+            padding: 55px 20px;
+        }
 
-    .container {
-      width: 90%;
-      max-width: 1000px;
-      margin: auto;
-    }
+        header h1 {
+            margin: 0;
+            font-size: 42px;
+        }
 
-    section {
-      background: white;
-      margin: 30px 0;
-      padding: 35px;
-      border-radius: 12px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-    }
+        header p {
+            font-size: 21px;
+            margin: 10px 0 0;
+        }
 
-    h2 {
-      color: #0f2747;
-      margin-top: 0;
-    }
+        .subtitulo {
+            margin-top: 15px;
+            font-size: 16px;
+            color: #dbeafe;
+        }
 
-    .beneficios {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
-      gap: 15px;
-      margin-top: 25px;
-    }
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+        }
 
-    .beneficio {
-      background: #f1f5f9;
-      padding: 20px;
-      border-radius: 10px;
-      text-align: center;
-      font-weight: bold;
-    }
+        section {
+            background: white;
+            margin: 30px 0;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
 
-    .videos {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
-      gap: 20px;
-    }
+        h2 {
+            color: #0f2747;
+            margin-top: 0;
+        }
 
-    .video {
-      border: 1px solid #dbe3ec;
-      border-radius: 10px;
-      padding: 25px;
-      text-align: center;
-    }
+        h3 {
+            color: #0f2747;
+        }
 
-    .video h3 {
-      color: #0f2747;
-    }
+        .beneficios {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 25px;
+        }
 
-    .boton {
-      display: inline-block;
-      background: #0f2747;
-      color: white;
-      padding: 12px 22px;
-      margin-top: 10px;
-      text-decoration: none;
-      border-radius: 7px;
-      font-weight: bold;
-    }
+        .beneficio {
+            background: #f1f5f9;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            font-weight: bold;
+        }
 
-    .boton:hover {
-      background: #1d4ed8;
-    }
+        .fuentes {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 25px 0;
+        }
 
-    .whatsapp {
-      background: #16883e;
-    }
+        .fuente {
+            background: white;
+            border: 1px solid #dbe3ec;
+            padding: 18px;
+            border-radius: 10px;
+            text-align: center;
+            font-weight: bold;
+        }
 
-    .contacto {
-      text-align: center;
-    }
+        .videos {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
 
-    .foto {
-      width: 150px;
-      height: 150px;
-      border-radius: 50%;
-      object-fit: cover;
-      margin-bottom: 15px;
-    }
+        .video {
+            border: 1px solid #dbe3ec;
+            border-radius: 10px;
+            padding: 25px;
+            text-align: center;
+        }
 
-    .destacado {
-      background: #eaf2ff;
-      border-left: 5px solid #0f2747;
-    }
+        .video h3 {
+            color: #0f2747;
+        }
 
-    footer {
-      background: #0f2747;
-      color: white;
-      text-align: center;
-      padding: 25px;
-      margin-top: 40px;
-    }
+        .boton {
+            display: inline-block;
+            background: #0f2747;
+            color: white;
+            padding: 12px 22px;
+            margin: 10px 5px;
+            text-decoration: none;
+            border-radius: 7px;
+            font-weight: bold;
+        }
 
-    @media (max-width: 600px) {
-      header h1 {
-        font-size: 32px;
-      }
+        .boton:hover {
+            background: #1d4ed8;
+        }
 
-      header p {
-        font-size: 18px;
-      }
+        .boton-presentacion {
+            background: #FFC107;
+            color: #0f2747;
+            font-size: 18px;
+            padding: 16px 28px;
+        }
 
-      section {
-        padding: 25px 20px;
-      }
-    }
-  </style>
+        .boton-presentacion:hover {
+            background: #e5ad06;
+            color: #0f2747;
+        }
+
+        .whatsapp {
+            background: #16883e;
+        }
+
+        .instagram {
+            background: #c13584;
+        }
+
+        .linkedin {
+            background: #0077b5;
+        }
+
+        .contacto {
+            text-align: center;
+        }
+
+        .foto {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        .destacado {
+            background: #eaf2ff;
+            border-left: 5px solid #0f2747;
+        }
+
+        .presentacion {
+            background: #0f2747;
+            color: white;
+            text-align: center;
+        }
+
+        .presentacion h2 {
+            color: white;
+        }
+
+        .presentacion .fuente {
+            color: #0f2747;
+        }
+
+        .proceso {
+            background: #f1f5f9;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+            border-left: 4px solid #0f2747;
+        }
+
+        .semaforos {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .verde {
+            background: #dcfce7;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .amarillo {
+            background: #fef3c7;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .rojo {
+            background: #fee2e2;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        footer {
+            background: #0f2747;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+
+            header h1 {
+                font-size: 32px;
+            }
+
+            header p {
+                font-size: 18px;
+            }
+
+            section {
+                padding: 25px 20px;
+            }
+
+            .boton {
+                display: block;
+                margin: 12px 0;
+            }
+
+        }
+
+    </style>
+
 </head>
 
 <body>
 
+<!-- ENCABEZADO -->
+
 <header>
-  <h1>🛒 Minimarket</h1>
 
-  <p>Controla tu negocio desde cualquier lugar</p>
+    <h1>🛒 Minimarket BI</h1>
 
-  <div class="subtitulo">
-    Ventas · Margen · Inventario · Compras · Gastos · Caja
-  </div>
+    <p>Controla tu negocio desde cualquier lugar</p>
+
+    <div class="subtitulo">
+        Ventas · Margen · Inventario · Compras · Gastos · Caja
+    </div>
+
 </header>
 
 
 <div class="container">
 
-  <section>
 
-    <h2>¿Sabes realmente cuánto gana tu negocio?</h2>
+    <!-- BENEFICIOS -->
 
-    <p>
-      Minimarket transforma la información de tu comercio en paneles
-      simples y visuales que permiten entender qué está ocurriendo en tu
-      negocio y tomar mejores decisiones.
-    </p>
+    <section>
 
-    <div class="beneficios">
-
-      <div class="beneficio">
-        💰 Ventas y rentabilidad
-      </div>
-
-      <div class="beneficio">
-        📦 Inventario y stock
-      </div>
-
-      <div class="beneficio">
-        🛒 Compras y proveedores
-      </div>
-
-      <div class="beneficio">
-        💸 Gastos
-      </div>
-
-      <div class="beneficio">
-        💵 Control de caja
-      </div>
-
-      <div class="beneficio">
-        📈 Evolución del negocio
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <section class="destacado">
-
-    <h2>💡 Una solución a la medida de tu negocio</h2>
-
-    <p>
-      Cada comercio funciona de manera diferente.
-    </p>
-
-    <p>
-      Primero analizamos cómo administras actualmente tus
-      <strong>ventas, compras, productos, inventario, gastos y caja</strong>.
-    </p>
-
-    <p>
-      También revisamos qué herramientas utilizas actualmente:
-      sistemas de venta, Excel, archivos CSV, planillas u otras fuentes.
-    </p>
-
-    <p>
-      Luego diseñamos un panel adaptado a la realidad y necesidades
-      de tu negocio.
-    </p>
-
-    <p>
-      <strong>
-        No necesitas necesariamente cambiar la forma en que trabajas.
-      </strong>
-    </p>
-
-  </section>
-
-
-  <section>
-
-    <h2>🎥 Conoce la solución</h2>
-
-    <p>
-      Revisa estas demostraciones para conocer algunos de los análisis
-      que puedes tener disponibles.
-    </p>
-
-    <div class="videos">
-
-
-      <div class="video">
-
-        <h3>📈 Resumen Ejecutivo</h3>
+        <h2>¿Sabes realmente cuánto gana tu negocio?</h2>
 
         <p>
-          Visualiza ventas, margen y los principales indicadores
-          de tu negocio.
+            Transformo la información de tu empresa en
+            paneles simples y visuales que permiten
+            entender qué está ocurriendo en tu negocio
+            y tomar mejores decisiones.
         </p>
 
-        <a class="boton"
-           href="https://drive.google.com/file/d/19dV1rkOud9cX7o521tABHnqdcvBCuh17/view?usp=drive_link"
-           target="_blank">
+        <div class="beneficios">
 
-          ▶ Ver video
+            <div class="beneficio">
+                💰 Ventas y rentabilidad
+            </div>
+
+            <div class="beneficio">
+                📦 Inventario y stock
+            </div>
+
+            <div class="beneficio">
+                🛒 Compras y proveedores
+            </div>
+
+            <div class="beneficio">
+                💸 Gastos
+            </div>
+
+            <div class="beneficio">
+                💵 Control de caja
+            </div>
+
+            <div class="beneficio">
+                📈 Evolución del negocio
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PRESENTACION COMERCIAL -->
+
+    <section class="presentacion">
+
+        <h2>📊 Conoce mi propuesta de servicios</h2>
+
+        <p>
+            Transformo tus datos en información útil
+            para tomar mejores decisiones.
+        </p>
+
+        <p>
+            Integro información proveniente de
+            diferentes orígenes de datos.
+        </p>
+
+        <div class="fuentes">
+
+            <div class="fuente">
+                📗 Planillas Excel
+            </div>
+
+            <div class="fuente">
+                📁 Archivos CSV
+            </div>
+
+            <div class="fuente">
+                🗄️ Bases de datos
+            </div>
+
+            <div class="fuente">
+                📄 PDF y documentos
+            </div>
+
+            <div class="fuente">
+                💳 Aplicaciones de pago
+            </div>
+
+            <div class="fuente">
+                💻 Sistemas administrativos
+            </div>
+
+        </div>
+
+        <p>
+            Descubre cómo podemos transformar
+            la información disponible en tu empresa
+            en paneles de gestión personalizados.
+        </p>
+
+        <a class="boton boton-presentacion"
+           href="https://docs.google.com/presentation/d/1-FyZXdZu3ZUkYMDkKqfQ2aeDDHhfev8r/preview"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            ▶ VER PRESENTACIÓN DE SERVICIOS
 
         </a>
 
-      </div>
+    </section>
 
 
-      <div class="video">
+    <!-- SOLUCION PERSONALIZADA -->
 
-        <h3>📦 Inventario y Abastecimiento</h3>
+    <section class="destacado">
+
+        <h2>💡 Una solución a la medida de tu negocio</h2>
 
         <p>
-          Controla stock, productos con bajo inventario,
-          compras y proveedores.
+            Cada empresa funciona de manera diferente.
         </p>
 
-        <a class="boton"
-           href="https://drive.google.com/file/d/1fNswBi7o45Rq0clttc2b5_KMnPZwjqDP/view?usp=drive_link"
-           target="_blank">
+        <p>
+            Primero analizamos cómo administras
+            actualmente tus:
+        </p>
 
-          ▶ Ver video
+        <div class="beneficios">
+
+            <div class="beneficio">Ventas</div>
+
+            <div class="beneficio">Compras</div>
+
+            <div class="beneficio">Productos</div>
+
+            <div class="beneficio">Inventario</div>
+
+            <div class="beneficio">Gastos</div>
+
+            <div class="beneficio">Caja</div>
+
+        </div>
+
+        <h3>Aplicaciones y sistemas de información</h3>
+
+        <p>
+            Evaluamos la información que actualmente
+            puedes obtener desde diferentes plataformas.
+        </p>
+
+        <div class="fuentes">
+
+            <div class="fuente">💳 TUU</div>
+
+            <div class="fuente">💳 Getnet</div>
+
+            <div class="fuente">💳 SumUp</div>
+
+            <div class="fuente">💳 Mercado Pago</div>
+
+            <div class="fuente">🛒 Bsale</div>
+
+            <div class="fuente">💻 Otros sistemas POS</div>
+
+        </div>
+
+        <p>
+            La integración dependerá de los datos
+            disponibles y de las posibilidades de
+            acceso a cada plataforma.
+        </p>
+
+        <p>
+            <strong>
+                No necesitas necesariamente cambiar
+                la forma en que trabajas.
+            </strong>
+        </p>
+
+        <p>
+            Aprovechamos la información que ya tienes
+            para construir una solución adaptada
+            a las necesidades de tu negocio.
+        </p>
+
+    </section>
+
+
+    <!-- VIDEOS DEMOSTRATIVOS -->
+
+    <section>
+
+        <h2>🎥 Conoce la solución</h2>
+
+        <p>
+            Revisa estas demostraciones para conocer
+            algunos de los análisis que puedes tener
+            disponibles.
+        </p>
+
+        <div class="videos">
+
+
+            <div class="video">
+
+                <h3>📈 Resumen Ejecutivo</h3>
+
+                <p>
+                    Visualiza ventas, margen,
+                    rentabilidad y los principales
+                    indicadores de tu negocio.
+                </p>
+
+                <a class="boton"
+                   href="https://drive.google.com/file/d/19dV1rkOud9cX7o521tABHnqdcvBCuh17/view?usp=drive_link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    ▶ Ver video
+
+                </a>
+
+            </div>
+
+
+            <div class="video">
+
+                <h3>📦 Inventario y Abastecimiento</h3>
+
+                <p>
+                    Controla stock, productos con
+                    bajo inventario, compras
+                    y proveedores.
+                </p>
+
+                <a class="boton"
+                   href="https://drive.google.com/file/d/1fNswBi7o45Rq0clttc2b5_KMnPZwjqDP/view?usp=drive_link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    ▶ Ver video
+
+                </a>
+
+            </div>
+
+
+            <div class="video">
+
+                <h3>💰 Gastos y Caja</h3>
+
+                <p>
+                    Analiza gastos, ingresos,
+                    egresos y movimientos de caja.
+                </p>
+
+                <a class="boton"
+                   href="https://drive.google.com/file/d/1z3HiN6da1qrovAwBbndvCTLH0WNfZig8/view?usp=drive_link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    ▶ Ver video
+
+                </a>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- INDICADORES DE GESTION -->
+
+    <section>
+
+        <h2>🚦 Indicadores de gestión</h2>
+
+        <p>
+            Identifica rápidamente el estado de tu
+            negocio mediante indicadores visuales
+            y metas previamente definidas.
+        </p>
+
+        <div class="semaforos">
+
+            <div class="verde">
+
+                <h3>🟢 Verde</h3>
+
+                Indicador dentro de lo esperado.
+
+            </div>
+
+            <div class="amarillo">
+
+                <h3>🟡 Amarillo</h3>
+
+                Indicador que requiere atención.
+
+            </div>
+
+            <div class="rojo">
+
+                <h3>🔴 Rojo</h3>
+
+                Indicador que requiere una acción correctiva.
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROCESO DE IMPLEMENTACION -->
+
+    <section>
+
+        <h2>🔄 ¿Cómo funciona el servicio?</h2>
+
+        <div class="proceso">
+
+            <h3>1️⃣ Conocemos tu negocio</h3>
+
+            Revisamos cómo administras actualmente
+            tu información y cuáles son tus necesidades.
+
+        </div>
+
+        <div class="proceso">
+
+            <h3>2️⃣ Analizamos tus fuentes de datos</h3>
+
+            Evaluamos la información disponible
+            en sistemas, aplicaciones y archivos.
+
+        </div>
+
+        <div class="proceso">
+
+            <h3>3️⃣ Extraemos y transformamos los datos</h3>
+
+            Limpiamos, validamos e integramos
+            la información de diferentes orígenes
+            mediante procesos ETL.
+
+        </div>
+
+        <div class="proceso">
+
+            <h3>4️⃣ Diseñamos tus paneles de gestión</h3>
+
+            Construimos gráficos e indicadores
+            adaptados a las necesidades de tu empresa.
+
+        </div>
+
+        <div class="proceso">
+
+            <h3>5️⃣ Implementamos la solución</h3>
+
+            Dejamos disponible una herramienta
+            de consulta desde un computador
+            o dispositivo móvil.
+
+        </div>
+
+        <div class="proceso">
+
+            <h3>6️⃣ Seguimiento y mejoras</h3>
+
+            La solución puede evolucionar de acuerdo
+            con las nuevas necesidades de tu negocio.
+
+        </div>
+
+    </section>
+
+
+    <!-- SEGURIDAD -->
+
+    <section class="destacado">
+
+        <h2>🔒 Seguridad y confidencialidad</h2>
+
+        <p>
+            Para realizar un diagnóstico inicial
+            podemos trabajar con:
+        </p>
+
+        <ul>
+
+            <li>Archivos Excel o CSV.</li>
+
+            <li>Datos de ejemplo.</li>
+
+            <li>Información anonimizada.</li>
+
+            <li>Exportaciones de tus sistemas actuales.</li>
+
+        </ul>
+
+        <p>
+            <strong>
+                No necesitas entregar contraseñas
+                ni claves de acceso para realizar
+                el diagnóstico inicial.
+            </strong>
+        </p>
+
+        <p>
+            Los mecanismos de acceso e integración
+            serán acordados previamente.
+        </p>
+
+    </section>
+
+
+    <!-- OBJETIVO -->
+
+    <section>
+
+        <h2>🎯 El objetivo</h2>
+
+        <p>
+            La idea no es solamente mostrar gráficos.
+        </p>
+
+        <p>
+            La solución busca ayudarte a responder
+            preguntas importantes:
+        </p>
+
+        <div class="beneficios">
+
+            <div class="beneficio">
+                ¿Cuánto estoy vendiendo?
+            </div>
+
+            <div class="beneficio">
+                ¿Cuánto estoy ganando?
+            </div>
+
+            <div class="beneficio">
+                ¿Qué productos se venden más?
+            </div>
+
+            <div class="beneficio">
+                ¿Qué productos necesito reponer?
+            </div>
+
+            <div class="beneficio">
+                ¿Cuánto estoy gastando?
+            </div>
+
+            <div class="beneficio">
+                ¿Cómo está funcionando mi negocio?
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TIPOS DE EMPRESAS -->
+
+    <section>
+
+        <h2>🏢 Soluciones para diferentes empresas</h2>
+
+        <p>
+            La solución no está limitada exclusivamente
+            a minimarkets. También puede adaptarse
+            a diferentes tipos de organizaciones.
+        </p>
+
+        <div class="beneficios">
+
+            <div class="beneficio">
+                🏪 Comercios y tiendas
+            </div>
+
+            <div class="beneficio">
+                🏢 Pequeñas y medianas empresas
+            </div>
+
+            <div class="beneficio">
+                🚚 Distribuidoras
+            </div>
+
+            <div class="beneficio">
+                💼 Empresas de servicios
+            </div>
+
+            <div class="beneficio">
+                🚀 Emprendedores
+            </div>
+
+            <div class="beneficio">
+                📋 Áreas administrativas
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACTO -->
+
+    <section class="contacto">
+
+        <h2>📱 Agenda un diagnóstico gratuito</h2>
+
+        <p>
+            Conversemos durante 20 minutos
+            para conocer las necesidades de tu empresa
+            y evaluar una solución personalizada.
+        </p>
+
+        <p>
+            <strong>Sin compromiso.</strong>
+        </p>
+
+        <img
+            src="https://github.com/vitoco888.png"
+            alt="Víctor Miranda"
+            class="foto"
+        >
+
+        <h2>Víctor Miranda</h2>
+
+        <p>
+            <strong>
+                Ingeniero de Datos |
+                Business Intelligence para PYMEs
+            </strong>
+        </p>
+
+        <a class="boton whatsapp"
+           href="https://wa.me/56922306637?text=Hola%2C%20vi%20tu%20pagina%20de%20BI%20y%20me%20gustaria%20conocer%20mas."
+           target="_blank"
+           rel="noopener noreferrer">
+
+            📱 Contactar por WhatsApp
 
         </a>
 
-      </div>
+        <a class="boton instagram"
+           href="https://www.instagram.com/victormiranda.bi/"
+           target="_blank"
+           rel="noopener noreferrer">
 
-
-      <div class="video">
-
-        <h3>💰 Gastos y Caja</h3>
-
-        <p>
-          Analiza gastos, ingresos, egresos
-          y movimientos de caja.
-        </p>
-
-        <a class="boton"
-           href="https://drive.google.com/file/d/1z3HiN6da1qrovAwBbndvCTLH0WNfZig8/view?usp=drive_link"
-           target="_blank">
-
-          ▶ Ver video
+            📷 Instagram
 
         </a>
 
-      </div>
+        <a class="boton linkedin"
+           href="https://www.linkedin.com/in/vitoco/"
+           target="_blank"
+           rel="noopener noreferrer">
 
-    </div>
+            💼 LinkedIn
 
-  </section>
+        </a>
 
+        <p>
 
-  <section>
+            WhatsApp: +56 9 2230 6637
 
-    <h2>🎯 El objetivo</h2>
+            <br>
 
-    <p>
-      La idea no es solamente mostrar gráficos.
-    </p>
+            Instagram: @victormiranda.bi
 
-    <p>
-      La solución busca ayudarte a responder preguntas importantes:
-    </p>
+        </p>
 
-    <div class="beneficios">
+        <a class="boton"
+           href="https://docs.google.com/presentation/d/1-FyZXdZu3ZUkYMDkKqfQ2aeDDHhfev8r/preview"
+           target="_blank"
+           rel="noopener noreferrer">
 
-      <div class="beneficio">
-        ¿Cuánto estoy vendiendo?
-      </div>
+            📊 Ver propuesta de servicios
 
-      <div class="beneficio">
-        ¿Cuánto estoy ganando?
-      </div>
+        </a>
 
-      <div class="beneficio">
-        ¿Qué productos se venden más?
-      </div>
+    </section>
 
-      <div class="beneficio">
-        ¿Qué productos necesito reponer?
-      </div>
-
-      <div class="beneficio">
-        ¿Cuánto estoy gastando?
-      </div>
-
-      <div class="beneficio">
-        ¿Cómo está funcionando mi negocio?
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <section class="contacto">
-
-    <img
-      src="https://github.com/vitoco888.png"
-      alt="Víctor Miranda"
-      class="foto"
-    >
-
-    <h2>Víctor Miranda</h2>
-
-    <p>
-      <strong>Business Intelligence para PYMEs</strong>
-    </p>
-
-    <p>
-      ¿Quieres evaluar una solución para tu negocio?
-    </p>
-
-    <a
-      class="boton whatsapp"
-      href="https://wa.me/56922306637?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Minimarket%20y%20me%20gustar%C3%ADa%20conocer%20m%C3%A1s."
-      target="_blank">
-
-      📱 Contactar por WhatsApp
-
-    </a>
-
-    <br><br>
-
-    <p>
-      Instagram:
-      <strong>@victormiranda.bi</strong>
-    </p>
-
-  </section>
 
 </div>
 
 
+<!-- PIE DE PAGINA -->
+
 <footer>
 
-  <strong>MINIMARKET</strong>
+    <strong>MINIMARKET BI | VÍCTOR MIRANDA</strong>
 
-  <br>
+    <br>
 
-  Transformamos la información de tu negocio en mejores decisiones.
+    Transformo tus datos en información útil
+    para tomar mejores decisiones.
 
 </footer>
 
 
 </body>
+
 </html>
